@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dinner Productivity — Next.js starter
 
 A simple, responsive Next.js website for dinnerproductivity.com with:
@@ -69,3 +70,21 @@ The `/admin` dashboard includes separate Articles, Categories and Authors sectio
 The updated `supabase/blog_cms.sql` creates or migrates the `categories` and `authors` tables and adds `category_id`, `author_id` and `author_name` to the articles table. Run the full SQL script after deploying the matching code. Then create your Supabase Auth administrator and grant access using the final commented SQL statement in that script. The public `/blog` listing and article page display the saved author name.
 
 Note: the CMS currently supports Draft and Published states. It does not claim to schedule future publication automatically.
+=======
+## Hi there 👋
+
+<!--
+**DinnerProductivity/dinnerproductivity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+>>>>>>> origin/main
