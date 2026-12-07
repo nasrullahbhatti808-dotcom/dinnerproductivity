@@ -11,6 +11,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${base}/productivity-recipes`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${base}/blog`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${base}/contact-us`, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${base}/write-for-us`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/privacy-policy`, changeFrequency: "yearly", priority: 0.3 },
   ];
   if (supabase) {

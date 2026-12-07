@@ -59,6 +59,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/productivity-recipes">Productivity Recipes</Link>
               <Link href="/blog">Blog</Link>
               <Link href="/contact-us">Contact Us</Link>
+              <Link href="/write-for-us">Write for Us</Link>
               <Link href="/privacy-policy">Privacy Policy</Link>
             </div>
             <small>© {new Date().getFullYear()} Dinner Productivity. All rights reserved.</small>
